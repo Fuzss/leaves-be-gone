@@ -1,0 +1,14 @@
+{
+  "leavesbegone.configuration.ignore_other_leave_types": "忽略其他树叶类型",
+  "leavesbegone.configuration.ignore_other_leave_types.button": "编辑",
+  "leavesbegone.configuration.ignore_other_leave_types.tooltip": "§e未与同类树叶相连的树叶将会凋落。§r\n§6默认值：false§r",
+  "leavesbegone.configuration.maximum_decay_ticks": "最大凋落刻数",
+  "leavesbegone.configuration.maximum_decay_ticks.button": "编辑",
+  "leavesbegone.configuration.maximum_decay_ticks.tooltip": "§e树叶完成凋落所需的最大刻数。§r\n§6默认值：20§r\n§e数值范围：> 0§r",
+  "leavesbegone.configuration.minimum_decay_ticks": "最小凋落刻数",
+  "leavesbegone.configuration.minimum_decay_ticks.button": "编辑",
+  "leavesbegone.configuration.minimum_decay_ticks.tooltip": "§e树叶开始凋落前的最少刻数。§r\n§6默认值：5§r\n§e数值范围：> 0§r",
+  "leavesbegone.configuration.section.leavesbegone.server.toml": "%s 服务器设置",
+  "leavesbegone.configuration.section.leavesbegone.server.toml.title": "%s 服务器配置",
+  "leavesbegone.configuration.title": "%s 配置"
+}
